@@ -1,0 +1,20 @@
+# Local-first ARA 2893 — Time Chronicler · Old Photography
+.DS_Store
+Thumbs.db
+*.local
+.env
+.env.*
+!.env.example
+node_modules/
+coverage/
+dist/
+build/
+.cache/
+*.log
+*.tmp
+*.swp
+.vscode/
+.idea/
+# Private timelines and photograph collections stay local
+private/
+timeline.local.md
